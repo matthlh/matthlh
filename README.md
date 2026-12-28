@@ -1,6 +1,6 @@
 # Matt He
 
-I'm in third-year CS at UBC (AI option, co-op). In January I start at SAP in Vancouver as an Agile Developer intern on Business Data Cloud.
+I'm a third-year CS student at UBC. Interning at SAP in Vancouver as an Agile Developer intern on Business Data Cloud.
 
 ## UBC Rewind
 
