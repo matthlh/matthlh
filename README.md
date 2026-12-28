@@ -4,7 +4,7 @@ I'm a third-year CS student at UBC. Interning at SAP in Vancouver as an Agile De
 
 ## UBC Rewind
 
-[![Riding a bike down Main Mall as students walk past](https://raw.githubusercontent.com/matthlh/ubc-rewind/main/docs/main-mall.jpg)](https://matthlh.github.io/ubc-rewind/)
+[![A person in a goose costume flexing over a pile of pushed-over students, riding the engineers' E, and standing on a moving car, next to a volleyball spike and a group doing emotes](ubc-rewind.webp)](https://matthlh.github.io/ubc-rewind/)
 
 A 3D copy of UBC's Vancouver campus you can walk around with friends, right in your browser. Bike down Main Mall, take the 99, or run off with the engineers' E. It's unofficial, and anyone can help build it.
 
